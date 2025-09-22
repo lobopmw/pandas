@@ -1,0 +1,9 @@
+pandas
+numpy
+openpyxl
+sentence-transformers
+faiss-cpu
+scikit-learn
+openai>=1.0.0   # opcional, se for usar API
+transformers    # opcional, se quiser testar um LLM local
+torch           # necessário p/ sentence-transformers / transformers
